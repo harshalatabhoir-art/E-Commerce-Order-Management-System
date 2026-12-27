@@ -6,23 +6,7 @@ without any Spring Boot or ORM framework.
 
 ---
 
-## 📋 Table of Contents
 
-- [Overview](#overview)
-- [Tech Stack](#tech-stack)
-- [Architecture](#architecture)
-- [Project Structure](#project-structure)
-- [Database Schema](#database-schema)
-- [Features](#features)
-- [Prerequisites](#prerequisites)
-- [Setup & Installation](#setup--installation)
-- [Running the Application](#running-the-application)
-- [Usage Guide](#usage-guide)
-- [Sample Output](#sample-output)
-- [Configuration](#configuration)
-- [Production Considerations](#production-considerations)
-
----
 
 ## Overview
 
@@ -497,20 +481,3 @@ The following would be added before production deployment:
 | Config Security | Plaintext password | Vault or AWS Secrets Manager |
 | Audit Trail | Timestamps only | Full `audit_log` table with change history |
 
----
-
-## License
-
-This project is licensed under the **MIT License**.
-
----
-
-## Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/AnupamNeon)
-- Email: anupammaurya84377@gmail.com
-
----
-
-> Built with ☕ Core Java — no frameworks, no magic, just clean code.
